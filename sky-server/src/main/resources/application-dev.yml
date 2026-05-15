@@ -1,0 +1,21 @@
+sky:
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    host: localhost
+    port: 3306
+    database: sky_take_out
+    username: your-mysql-username
+    password: your-mysql-password
+  alioss:
+    endpoint: oss-cn-guangzhou.aliyuncs.com
+    access-key-id: your-alioss-access-key-id
+    access-key-secret: your-alioss-access-key-secret
+    bucket-name: your-alioss-bucket-name
+  redis:
+    host: localhost
+    port: 6379
+    database: 0
+    # password:
+  wechat:
+    appid: your-wechat-appid
+    secret: your-wechat-secret

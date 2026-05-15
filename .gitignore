@@ -1,0 +1,7 @@
+**/target/
+.spec-workflow/
+.idea
+*.iml
+*.class
+*Test.java
+**/test/
